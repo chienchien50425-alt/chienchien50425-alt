@@ -2,7 +2,7 @@
 
 -  Veterinarian turned analyst — 5 years in healthcare
 -  Business Insights & Analytics @ Humber Polytechnic
--  Passionate about detect pain points and using data to solve problems
+-  Passionate about detect pain points and use data to solve problems
 
 ## My current status
 
