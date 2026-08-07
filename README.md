@@ -7,7 +7,7 @@
 ## My current status
 
 - 👀 Actively looking for co-op!
-- 🔭 I’m currently working on building Austin animal shelter dashboard
+- 🔭 Kepp building, currently exploring RAG and agent workflows
 - 👯 I’m looking to collaborate on solving real-world problems
 - 🤿 A freediver with no ocean to dive
 
