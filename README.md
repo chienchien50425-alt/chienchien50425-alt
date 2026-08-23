@@ -3,12 +3,11 @@
 -  Veterinarian turned data & AI builder
 -  Business Insights & Analytics @ Humber Polytechnic
 -  Few things feel as satisfying as seeing a tool I built make a difference for someone, even a small one!
--  I'd rather build a tool once than do the same task twice 💦
 
 ## My current status
 
 - 👀 Actively looking for co-op!
-- 🔭 Keep building, currently exploring RAG and agent workflows
+- 🔭 Keep building, currently learning AI-Enabled Database Solutions
 - 👯 I’m looking to collaborate on solving real-world problems
 - 🤿 A freediver with no ocean to dive
 
